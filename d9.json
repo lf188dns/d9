@@ -39,6 +39,45 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
+   "key": "taopian",
+   "name": "🕹️淘片采集",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "ext": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
+  },
+  {
+   "key": "xgzy",
+   "name": "🍉西瓜采集",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "ext": "https://caiji.xgzyapi.com/api.php/provide/vod",
+   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
+  },
+  {
+   "key": "huyazy",
+   "name": "🐯虎牙采集",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "ext": "https://www.huyaapi.com/api.php/provide/vod",
+   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
+  },
+  {
    "key": "wujin",
    "name": "♾️无尽资源",
    "type": 3,
@@ -117,19 +156,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
-   "key": "taopian",
-   "name": "🕹️淘片采集",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "ext": "https://taopianapi.com/cjapi/mc/vod/json.html",
-   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
-  },
-  {
    "key": "hongniu",
    "name": "🔴红牛资源",
    "type": 3,
@@ -178,32 +204,6 @@
    "quickSearch": 1,
    "timeout": 15,
    "changeable": 1,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
-  },
-  {
-   "key": "xgzy",
-   "name": "🍉西瓜采集",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "ext": "https://caiji.xgzyapi.com/api.php/provide/vod",
-   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
-  },
-  {
-   "key": "huyazy",
-   "name": "🐯虎牙采集",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "ext": "https://www.huyaapi.com/api.php/provide/vod",
-   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
