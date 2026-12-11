@@ -15,18 +15,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
-   "key": "jinpai",
-   "name": "🥇金牌影视",
-   "type": 3,
-   "api": "csp_JinPaiF",
-   "ext": "https://www.scjtsw.cn",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "timeout": 15,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
-  },
-  {
    "key": "csp_ttian",
    "name": "📺天天影视",
    "type": 3,
@@ -35,6 +23,18 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
+   "timeout": 15,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
+  },
+  {
+   "key": "jinpai",
+   "name": "🥇金牌影视",
+   "type": 3,
+   "api": "csp_JinPaiF",
+   "ext": "https://www.scjtsw.cn",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
    "timeout": 15,
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
