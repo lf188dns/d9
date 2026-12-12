@@ -68,7 +68,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a192.txt",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a193.txt",
  "spiderTimeout": 10,
  "player": {
   "ijk": {
@@ -241,17 +241,19 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "he",
-   "name": "🛰懂片·聚合·V101诊断",
+   "name": "🛰懂片·聚合·V97",
    "type": 3,
    "api": "csp_HeCms",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "{\"sites\": [{\"name\": \"无尽\", \"api\": \"https://api.wujinapi.me/api.php/provide/vod\"}, {\"name\": \"暴风\", \"api\": \"https://bfzy2.tv/api.php/provide/vod\"}, {\"name\": \"最大\", \"api\": \"https://api.zuidapi.com/api.php/provide/vod\"}, {\"name\": \"魔都\", \"api\": \"https://www.mdzyapi.com/api.php/provide/vod\"}, {\"name\": \"360\", \"api\": \"https://360zyzz.com/api.php/provide/vod\"}, {\"name\": \"红牛\", \"api\": \"https://www.hongniuzy2.com/api.php/provide/vod\"}, {\"name\": \"优酷\", \"api\": \"https://api.ukuapi88.com/api.php/provide/vod\"}, {\"name\": \"量子\", \"api\": \"https://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"百度\", \"api\": \"https://api.apibdzy.com/api.php/provide/vod\"}, {\"name\": \"非凡\", \"api\": \"http://api.ffzyapi.com/api.php/provide/vod\"}, {\"name\": \"闪电\", \"api\": \"https://sdzyapi.com/api.php/provide/vod\"}, {\"name\": \"速播\", \"api\": \"https://subocj.com/api.php/provide/vod\"}, {\"name\": \"天涯\", \"api\": \"https://tyyszy.com/api.php/provide/vod\"}, {\"name\": \"黑料\", \"api\": \"https://www.heiliaozyapi.com/api.php/provide/vod\"}, {\"name\": \"虎牙\", \"api\": \"https://www.huyaapi.com/api.php/provide/vod\"}, {\"name\": \"金鹰\", \"api\": \"https://jyzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速\", \"api\": \"https://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"豪华\", \"api\": \"https://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"豪华2\", \"api\": \"http://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速2\", \"api\": \"http://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"量子2\", \"api\": \"http://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"虎牙2\", \"api\": \"http://www.huyaapi.com/api.php/provide/vod\"}], \"homeApi\": \"http://v.rbotv.cn\"}"
+   "ext": "{\"sites\": [{\"name\": \"无尽\", \"api\": \"https://api.wujinapi.me/api.php/provide/vod\"}, {\"name\": \"暴风\", \"api\": \"https://bfzy2.tv/api.php/provide/vod\"}, {\"name\": \"最大\", \"api\": \"https://api.zuidapi.com/api.php/provide/vod\"}, {\"name\": \"魔都\", \"api\": \"https://www.mdzyapi.com/api.php/provide/vod\"}, {\"name\": \"360\", \"api\": \"https://360zyzz.com/api.php/provide/vod\"}, {\"name\": \"红牛\", \"api\": \"https://www.hongniuzy2.com/api.php/provide/vod\"}, {\"name\": \"优酷\", \"api\": \"https://api.ukuapi88.com/api.php/provide/vod\"}, {\"name\": \"量子\", \"api\": \"https://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"百度\", \"api\": \"https://api.apibdzy.com/api.php/provide/vod\"}, {\"name\": \"非凡\", \"api\": \"http://api.ffzyapi.com/api.php/provide/vod\"}, {\"name\": \"闪电\", \"api\": \"https://sdzyapi.com/api.php/provide/vod\"}, {\"name\": \"速播\", \"api\": \"https://subocj.com/api.php/provide/vod\"}, {\"name\": \"天涯\", \"api\": \"https://tyyszy.com/api.php/provide/vod\"}, {\"name\": \"黑料\", \"api\": \"https://www.heiliaozyapi.com/api.php/provide/vod\"}, {\"name\": \"虎牙\", \"api\": \"https://www.huyaapi.com/api.php/provide/vod\"}, {\"name\": \"金鹰\", \"api\": \"https://jyzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速\", \"api\": \"https://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"豪华\", \"api\": \"https://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"豪华2\", \"api\": \"http://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速2\", \"api\": \"http://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"量子2\", \"api\": \"http://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"虎牙2\", \"api\": \"http://www.huyaapi.com/api.php/provide/vod\"}], \"homeApi\": \"http://v.rbotv.cn\"}",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a188.txt"
   },
   {
    "key": "csp_ttian",
@@ -262,7 +264,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "追追",
@@ -273,7 +276,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 8
+   "timeout": 8,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "jarcai",
@@ -284,7 +288,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 8
+   "timeout": 8,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "优酷资源",
@@ -295,6 +300,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://api.ukuapi88.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt",
    "timeout": 4
   },
   {
@@ -306,6 +312,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://api.guangsuapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt",
    "timeout": 4
   },
   {
@@ -317,7 +324,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "ext": "https://hhzyapi.com/api.php/provide/vod"
+   "ext": "https://hhzyapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "三九",
@@ -332,7 +340,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 8
+   "timeout": 8,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "lzzy4",
@@ -344,7 +353,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "guangsu",
@@ -355,7 +365,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
+   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "暴风备线",
@@ -366,6 +377,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://bfzy2.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt",
    "timeout": 4
   },
   {
@@ -377,7 +389,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8"
+   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "w1905",
@@ -387,7 +400,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "nongmin",
@@ -398,7 +412,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "hongniu",
@@ -410,7 +425,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "xgzy",
@@ -422,7 +438,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "lzzy",
@@ -434,7 +451,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 4
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "zy360",
@@ -445,7 +463,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "ext": "https://360zyzz.com/api.php/provide/vod"
+   "ext": "https://360zyzz.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   },
   {
    "key": "feifan",
@@ -456,7 +475,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "ext": "https://ffzy5.tv/api.php/provide/vod"
+   "ext": "https://ffzy5.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a89.txt"
   }
  ]
 }
