@@ -68,7 +68,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a193.txt",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a194.txt",
  "spiderTimeout": 10,
  "player": {
   "ijk": {
@@ -246,7 +246,7 @@
   },
   {
    "key": "he",
-   "name": "🛰懂片·聚合·V104@a193",
+   "name": "🛰懂片·聚合·V105",
    "type": 3,
    "api": "csp_HeCms",
    "searchable": 1,
