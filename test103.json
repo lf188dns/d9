@@ -68,7 +68,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/t103.txt",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t103.txt",
  "spiderTimeout": 10,
  "player": {
   "ijk": {
@@ -242,7 +242,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/t103.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t103.txt"
   },
   {
    "key": "rebang",
@@ -256,7 +256,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/t103.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t103.txt"
   },
   {
    "key": "wencai",
@@ -268,7 +268,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 8,
-   "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/t103.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t103.txt"
   }
  ]
 }
