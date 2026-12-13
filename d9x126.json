@@ -274,8 +274,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "IDX2|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t127.txt",
+      "ext": "IDX3|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t128.txt",
       "timeout": 15,
       "changeable": 1
     },
