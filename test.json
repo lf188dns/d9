@@ -68,7 +68,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t100.txt",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t101.txt",
  "spiderTimeout": 10,
  "player": {
   "ijk": {
@@ -232,7 +232,7 @@
  "sites": [
   {
    "key": "agg",
-   "name": "📺聚合M3U8|T100",
+   "name": "📺聚合M3U8|T101",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -242,11 +242,11 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t100.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t101.txt"
   },
   {
    "key": "rebang",
-   "name": "📺热播|T100",
+   "name": "📺热播|T101",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -256,11 +256,11 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t100.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t101.txt"
   },
   {
    "key": "wencai",
-   "name": "🎭文才|T100",
+   "name": "🎭文才|T101",
    "type": 3,
    "api": "csp_WenCaiX",
    "ext": "https://www.jxshdzs.com/|https://www.hellorlgzf7sn.com/",
@@ -268,7 +268,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 8,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t100.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t101.txt"
   }
  ]
 }
