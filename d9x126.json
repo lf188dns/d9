@@ -242,7 +242,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "agg120",
@@ -253,7 +254,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "CNT|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t132.txt"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "ikanbot125",
@@ -265,7 +266,7 @@
       "quickSearch": 1,
       "timeout": 15,
       "changeable": 1,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t132.txt"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "zjm126",
@@ -275,8 +276,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "POOL|IDX3|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t132.txt",
+      "ext": "POOL|IDX3|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8|https://api.apibdzy.com/api.php/provide/vod|https://lovedan.net/api.php/provide/vod|https://api.zuidapi.com/api.php/provide/vod|https://cj.yayazy.net/api.php/provide/vod|https://tyyszyapi.com/api.php/provide/vod|https://api.niuniuzy.me/api.php/provide/vod|https://caiji.moduapi.cc/api.php/provide/vod|https://subocj.com/api.php/provide/vod",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt",
       "timeout": 15,
       "changeable": 1
     },
@@ -290,7 +291,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "追追",
@@ -302,7 +304,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 8,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "jarcai",
@@ -314,7 +317,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 8,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "优酷资源",
@@ -326,7 +330,8 @@
       "filterable": 1,
       "ext": "https://api.ukuapi88.com/api.php/provide/vod",
       "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
-      "timeout": 4
+      "timeout": 4,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "光速备线",
@@ -338,7 +343,8 @@
       "filterable": 1,
       "ext": "https://api.guangsuapi.com/api.php/provide/vod",
       "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
-      "timeout": 4
+      "timeout": 4,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "haohua",
@@ -350,7 +356,8 @@
       "filterable": 1,
       "timeout": 4,
       "ext": "https://hhzyapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "三九",
@@ -366,7 +373,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 8,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "lzzy4",
@@ -379,7 +387,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "guangsu",
@@ -391,7 +400,8 @@
       "filterable": 1,
       "timeout": 4,
       "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "暴风备线",
@@ -403,7 +413,8 @@
       "filterable": 1,
       "ext": "https://bfzy2.tv/api.php/provide/vod",
       "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
-      "timeout": 4
+      "timeout": 4,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "baofeng",
@@ -415,7 +426,8 @@
       "filterable": 1,
       "timeout": 4,
       "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "w1905",
@@ -426,7 +438,8 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "nongmin",
@@ -438,7 +451,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "hongniu",
@@ -451,7 +465,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "xgzy",
@@ -464,7 +479,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "lzzy",
@@ -477,7 +493,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 4,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "zy360",
@@ -489,7 +506,8 @@
       "filterable": 1,
       "timeout": 4,
       "ext": "https://360zyzz.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     },
     {
       "key": "feifan",
@@ -501,7 +519,8 @@
       "filterable": 1,
       "timeout": 4,
       "ext": "https://ffzy5.tv/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt"
+      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t114.txt",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t133.txt"
     }
   ]
 }
