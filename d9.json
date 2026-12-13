@@ -469,7 +469,7 @@
   },
   {
    "key": "热播_t96",
-   "name": "🧪聚合|M3U8·测T98",
+   "name": "🧪聚合|M3U8·测T99",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -479,11 +479,11 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t98.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t99.txt"
   },
   {
    "key": "jarcai_t96",
-   "name": "🧪文才|弹幕·测T98",
+   "name": "🧪文才|弹幕·测T99",
    "type": 3,
    "api": "csp_WenCaiX",
    "ext": "https://www.jxshdzs.com/|https://www.hellorlgzf7sn.com/",
@@ -491,11 +491,11 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 8,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t98.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t99.txt"
   },
   {
    "key": "热播_t96_2",
-   "name": "🧪聚合M3U8备用·测T98-2",
+   "name": "🧪聚合M3U8备用·测T99-2",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -505,11 +505,11 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t98.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t99.txt"
   },
   {
    "key": "热播_t96_3",
-   "name": "🧪聚合M3U8备用·测T98-3",
+   "name": "🧪聚合M3U8备用·测T99-3",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -519,7 +519,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 4,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t98.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t99.txt"
   }
  ]
 }
