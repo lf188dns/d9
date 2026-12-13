@@ -266,7 +266,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 8,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t96.txt"
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a93.txt"
   },
   {
    "key": "jarcai",
@@ -466,6 +466,32 @@
    "timeout": 4,
    "ext": "https://ffzy5.tv/api.php/provide/vod",
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a93.txt"
+  },
+  {
+   "key": "热播_t96",
+   "name": "🧪热播|多线·测T96",
+   "type": 3,
+   "api": "csp_TianV3",
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 4,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t96.txt"
+  },
+  {
+   "key": "jarcai_t96",
+   "name": "🧪文才|弹幕·测T96",
+   "type": 3,
+   "api": "csp_WenCaiX",
+   "ext": "https://www.jxshdzs.com/|https://www.hellorlgzf7sn.com/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 8,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t96.txt"
   }
  ]
 }
