@@ -267,19 +267,6 @@
       "changeable": 1
     },
     {
-      "key": "zjm126",
-      "name": "🎬自建多线|T126",
-      "type": 3,
-      "api": "csp_CmsMulti",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "IDX2|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t126.txt",
-      "timeout": 15,
-      "changeable": 1
-    },
-    {
       "key": "csp_ttian",
       "name": "📺天天影视",
       "type": 3,
