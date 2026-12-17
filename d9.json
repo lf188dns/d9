@@ -234,9 +234,12 @@
       "key": "热播",
       "name": "📺热播|多线",
       "type": 3,
-      "api": "csp_TianV3",
+      "api": "csp_DanmuWrapper",
       "ext": {
-        "url": "http://v.rbotv.cn"
+        "api": "TianV3",
+        "ext": {
+          "url": "http://v.rbotv.cn"
+        }
       },
       "searchable": 1,
       "quickSearch": 1,
@@ -258,8 +261,11 @@
       "key": "追追",
       "name": "⚡追追|弹幕",
       "type": 3,
-      "api": "csp_WenCaiX",
-      "ext": "https://www.hellorlgzf7sn.com/",
+      "api": "csp_DanmuWrapper",
+      "ext": {
+        "api": "WenCaiX",
+        "ext": "https://www.hellorlgzf7sn.com/"
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -269,8 +275,11 @@
       "key": "jarcai",
       "name": "🎭文才|弹幕",
       "type": 3,
-      "api": "csp_WenCaiX",
-      "ext": "https://www.jxshdzs.com/|https://www.hellorlgzf7sn.com/",
+      "api": "csp_DanmuWrapper",
+      "ext": {
+        "api": "WenCaiX",
+        "ext": "https://www.jxshdzs.com/|https://www.hellorlgzf7sn.com/"
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -373,18 +382,25 @@
       "key": "w1905",
       "name": "🎥1905影视",
       "type": 3,
-      "api": "csp_Web1905",
+      "api": "csp_DanmuWrapper",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "timeout": 4
+      "timeout": 4,
+      "ext": {
+        "api": "Web1905",
+        "ext": ""
+      }
     },
     {
       "key": "nongmin",
       "name": "🌾农民影视",
       "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
+      "api": "csp_DanmuWrapper",
+      "ext": {
+        "api": "Wwys",
+        "ext": "https://vip.wwgz.cn:5200"
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
