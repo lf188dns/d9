@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot45",
-      "name": "📺热播|多线@v45cdn",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
