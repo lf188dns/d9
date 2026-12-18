@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot43",
-      "name": "📺热播|多线@v43新key",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
