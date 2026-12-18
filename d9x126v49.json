@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot49",
-      "name": "📺热播|多线@v49状态",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
