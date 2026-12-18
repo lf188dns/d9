@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "热播",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": {
@@ -248,7 +248,7 @@
     },
     {
       "key": "csp_ttian",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
@@ -259,7 +259,7 @@
     },
     {
       "key": "追追",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": {
@@ -273,7 +273,7 @@
     },
     {
       "key": "jarcai",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": {
@@ -380,7 +380,7 @@
     },
     {
       "key": "w1905",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "searchable": 1,
@@ -394,7 +394,7 @@
     },
     {
       "key": "nongmin",
-      "name": "📺天天影视|弹幕@v61",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": {
