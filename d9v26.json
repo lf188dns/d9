@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "热播",
-      "name": "📺热播|多线@v26",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
