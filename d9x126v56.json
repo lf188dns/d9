@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot56",
-      "name": "📺热播|多线@v56双站",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
@@ -246,7 +246,7 @@
     },
     {
       "key": "tt56",
-      "name": "📺天天影视|弹幕@v56",
+      "name": "📺天天影视|弹幕",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
