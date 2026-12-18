@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot50",
-      "name": "📺热播|多线@v50三法",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
