@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot47",
-      "name": "📺热播|多线@v47状态",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
