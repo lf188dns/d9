@@ -68,7 +68,7 @@
   "flags": [
     "ijk"
   ],
-  "spider": "https://aka.doubaocdn.com/s/Wz6TDdBuVx",
+  "spider": "https://aka.doubaocdn.com/s/2kGPUHItQ1",
   "spiderTimeout": 10,
   "player": {
     "ijk": {
@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "热播",
-      "name": "📺热播|多线@V1.3核对",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_DanmuWrapper",
       "ext": {
