@@ -232,7 +232,7 @@
   "sites": [
     {
       "key": "hot55",
-      "name": "📺热播|多线@v55权限",
+      "name": "📺热播|多线",
       "type": 3,
       "api": "csp_TianV3",
       "ext": {
