@@ -247,7 +247,7 @@ def build_one(name, verbose=True):
     if not good:
         return None
     good.sort(key=lambda l: -len(l[2]))
-    out = ["T|" + name]
+    out = ["T|" + name, "W|" + str(int(time.time()))]
     pic = ""
     for rows in st_rows.values():
         for r in rows:
