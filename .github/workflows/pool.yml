@@ -1,0 +1,43 @@
+name: pool
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+    - cron: "20 3 * * *"
+jobs:
+  poll:
+    if: github.event.schedule == '*/30 * * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: 消费上报建池
+        run: python3 tools/pool_build.py --ntfy
+      - name: 提交
+        run: |
+          git config user.name d9-bot
+          git config user.email bot@local
+          git add -A
+          git diff --cached --quiet || git commit -m "pool: ntfy 上报建池 $(date -u +%m%d%H%M)"
+          git push
+  warm:
+    if: github.event.schedule == '20 3 * * *'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: 扫 30 站列表扩队列
+        run: python3 tools/pool_build.py --scan
+      - name: 预热 200 部（含探活）
+        run: python3 tools/pool_build.py --warm 200
+      - name: 30 天前的池子重建
+        run: python3 tools/pool_build.py --days 30 --warm 40
+      - name: 提交
+        run: |
+          git config user.name d9-bot
+          git config user.email bot@local
+          git add -A
+          git diff --cached --quiet || git commit -m "pool: 每日预热 $(date -u +%m%d)"
+          git push
