@@ -20,7 +20,8 @@ UA = "okhttp/3.12.13"
 STATIONS = json.load(open(os.path.join(os.path.dirname(__file__), "stations.json"), encoding="utf-8"))
 TIAN_HOST = "http://v.rbotv.cn"
 TIAN_SALT = "7gp0bnd2sr85ydii2j32pcypscoc4w6c7g5spl"
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_here = os.path.abspath(os.path.dirname(__file__))
+ROOT = os.environ.get("POOL_ROOT") or (os.path.abspath(os.path.join(_here, "..")) if os.path.basename(_here) == "tools" else _here)
 POOL = os.path.join(ROOT, "pool")
 NTFY = "https://ntfy.sh/dytv-q-8f3a2c"
 
