@@ -1,6 +1,6 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/jv67.txt",
-  "spiderTimeout": 12,
+  "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/jv68.txt",
+  "spiderTimeout": 20,
   "flags": [
     "ijk"
   ],
