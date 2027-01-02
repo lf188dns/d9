@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/jv65.txt",
+  "spider": "https://cdn.jsdelivr.net/gh/lf188dns/a@main/jv66.txt",
   "spiderTimeout": 12,
   "flags": [
     "ijk"
@@ -162,6 +162,13 @@
       ]
     }
   ],
+  "ads": [
+    "lzizy1.com",
+    "lzizy4.com",
+    "vip.ffzy",
+    "hd.ffzy"
+  ],
+  "parses": [],
   "sites": [
     {
       "key": "🎬金鹰资源1",
